@@ -78,6 +78,7 @@
         - https://blog.whiteflag.io/blog/from-windows-drivers-to-a-almost-fully-working-edr/
         - https://youtube.com/playlist?list=PLc2_LEyTNutFkUliQMTZ_FHl8kNx3f5-E&si=8kHcC_FIxccHBR5H
         - https://sensepost.com/blog/2024/sensecon-23-from-windows-drivers-to-an-almost-fully-working-edr/
+    - Fibratus: https://github.com/rabbitstack/fibratus
 - Open Source EDRs Comparison by [@dobin](https://github.com/dobin)
     
     ![Open-Source-EDR-Comparison.png](https://github.com/An0nUD4Y/AV-EDR-Lab-Environment-Setup/blob/main/Images/Open-Source-EDR-Comparison.png)
@@ -110,7 +111,7 @@
 
 - Avoid using windows if you are worried about windows telemetry while writing your malware.
 - Tiny11Builder (To remove many windows unnecessary components including telemetry) (Taken from [here](https://silentwarble.com/posts/making-monsters-1/)) : https://github.com/ntdevlabs/tiny11builder
-
+- Detonator to execute malware in a VM & access EDR logs: https://github.com/dobin/detonatorAgent / https://github.com/dobin/detonator
 
 ## AV/EDR Internals/ Telemetry/Benchmarking/Working
 
@@ -122,7 +123,11 @@
     - https://youtu.be/CKfjLnEMfvI?si=2iiKBt1El9PGnhEt
     - https://www.youtube.com/live/VwpTyS7l5yo?si=djCZpKyWHGm8042-
     - https://youtu.be/vdYdKmgm20U?si=KIUNis9VrO4clSqF
-    
+- Defender internals
+    - https://github.com/HackingLZ/maps_scanner
+    - https://github.com/HackingLZ/defender_overview/blob/main/md/00_overview.md
+    - https://retooling.io/blog/an-unexpected-journey-into-microsoft-defenders-signature-world
+    - https://blog.deeb.ch/posts/avred-update/    
 - EDR Telemetry - Various EDR Telemetry : https://github.com/tsale/EDR-Telemetry
     - https://www.edr-telemetry.com/
     - EDR Telemetry Spreadsheet : https://docs.google.com/spreadsheets/u/1/d/1ZMFrD6F6tvPtf_8McC-kWrNBBec_6Si3NW6AoWf3Kbg/htmlview
@@ -140,7 +145,7 @@
     <img src="https://github.com/An0nUD4Y/AV-EDR-Lab-Environment-Setup/blob/main/Images/Gartner's-Magic-Quadrant.png" alt="Gartner's-Magic-Quadrant" width="500"/>
     
     - Taken From : https://github.com/helviojunior/hookchain/blob/main/HookChain_en_v1.5.pdf
-
+    - more links: https://github.com/dobin/AwesomeMalDevLinks/blob/main/data/in/edrdev.txt
 
 ## Credits
 - Thanks to MaldevAcademy Discord Members for initial List
